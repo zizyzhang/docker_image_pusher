@@ -1,2 +1,1 @@
---platform linux/amd64
-# i374 newline-injection probe pzs-i374-probe-nonexist:tag
+hello-world:latest
