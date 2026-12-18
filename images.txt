@@ -1,1 +1,2 @@
-hello-world:latest
+--platform linux/amd64
+# artex-verify-4256-probe hello-world:latest
